@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://baram-bot.github.io/saemtkd/sitemap.xml
