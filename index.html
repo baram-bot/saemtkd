@@ -222,6 +222,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .tw-caret{display:inline-block;width:.08em;height:.95em;margin-left:.06em;background:var(--gold);vertical-align:-.1em;animation:blink .8s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 .gp{font-style:normal;font-family:"Noto Serif KR",serif;font-weight:900;font-size:1.2em;background:linear-gradient(180deg,#f6dfa6 0%,#d9b27c 55%,#b8894a 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.info{margin-top:44px;border-top:1px solid var(--line)}
+.info .row{display:grid;grid-template-columns:140px 1fr auto;gap:20px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);min-height:44px}
+.info .k{color:var(--gold);font-weight:700;font-size:14px;letter-spacing:.04em}
+.info .v{color:#fff;font-size:17px}
+.info .go{color:rgba(255,255,255,.6);font-size:13.5px}
+.info a.row:hover .go{color:var(--gold)}
+@media(max-width:700px){.info .row{grid-template-columns:1fr;gap:4px}}
 /* polish */
 .grain:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
 .saem,.contact{position:relative}
@@ -399,6 +406,11 @@ section{position:relative}
     <h2 class="reveal" style="margin-top:18px">아이의 첫 스승을<br>찾고 계신가요.</h2>
     <a class="tel reveal" href="tel:0319917788">031-991-7788</a>
     <div class="btnrow reveal"><a class="btnx fill" href="tel:0319917788">전화 상담하기</a><a class="btnx" href="http://pf.kakao.com/_AsMvX" target="_blank" rel="noopener">카카오톡 상담</a><a class="btnx" href="https://map.naver.com/p/entry/place/35957427" target="_blank" rel="noopener">네이버 지도 · 오시는 길</a></div>
+    <div class="info reveal">
+      <a class="row" href="https://map.naver.com/p/entry/place/35957427" target="_blank" rel="noopener"><span class="k">오시는 길</span><span class="v" id="addr">경기도 김포시 운양동</span><span class="go">네이버 지도 보기 →</span></a>
+      <a class="row" href="http://pf.kakao.com/_AsMvX" target="_blank" rel="noopener"><span class="k">카카오톡 상담</span><span class="v">카카오톡 채널 ‘쌤태권도장’ · 언제든 편하게 문의 주세요. 환영합니다!</span><span class="go">톡 보내기 →</span></a>
+      <div class="row"><span class="k">상담 시간</span><span class="v">카카오톡 매일 오전 9시 ~ 저녁 9시 · 전화 031-991-7788</span></div>
+    </div>
     <div class="links reveal">
       <a href="https://blog.naver.com/saemtkd" target="_blank" rel="noopener">네이버 블로그</a>
       <a href="https://www.instagram.com/saem_t.k.d" target="_blank" rel="noopener">인스타그램</a>
