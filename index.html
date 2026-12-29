@@ -259,6 +259,15 @@ section{position:relative}
 .reveal{opacity:0;transform:translateY(30px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.8,.2,1)}
 .reveal.on{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* 휴대폰: 사진·영상은 원래 비율(16:9) 그대로 위에 한 줄, 글은 그 아래 */
+@media(max-width:900px){
+.hero{--band:calc(100vw * 9 / 16);--top:72px}
+.hero .bg,.hero video{inset:auto;top:var(--top);left:0;right:0;width:100%;height:var(--band);bottom:auto;object-fit:cover;animation:none}
+.hero .shade{background:linear-gradient(180deg,rgba(12,14,18,.25) 0,rgba(12,14,18,0) calc(var(--top) + var(--band)*.55),var(--ink) calc(var(--top) + var(--band)),var(--ink) 100%)}
+.hero .gold{background:linear-gradient(180deg,rgba(217,178,124,.10),transparent 40%)}
+.hero .content{padding-top:calc(var(--band) - 8px)}
+}
 </style>
 </head>
 <body>
